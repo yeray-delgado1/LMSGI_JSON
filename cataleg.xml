@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    Document XML que representa el catàleg de productes d'una botiga online.
+    L'arrel és <botiga>, que conté una llista de productes.
+-->
+<botiga nom="BotigaInformatica">
+    
+    <!-- Contenidor principal dels productes -->
+    <productes>
+        
+        <!-- Producte 1 amb atribut de codi únic -->
+        <product codi="P001">
+            <informacio>
+                <nom>Portàtil Gaming</nom>
+                <descripcio>Portàtil a jocs i edició de vídeo</descripcio>
+                <categoria>Informàtica</categoria>
+            </informacio>
+            
+            <!-- Detalls comercials del producte -->
+            <detalls>
+                <preu moneda="EUR">1299.99</preu>
+                <disponibilitat>En estoc</disponibilitat>
+                <imatge>https://www.exemple.com/imatges/portatil_gaming.jpg</imatge>
+            </detalls>
+        </product>
+        
+        <!-- Producte 2 amb estructura equivalent -->
+        <product codi="P002">
+            <informacio>
+                <nom>Auriculars Bluetooth</nom>
+                <descripcio>Auriculars inalàmbrics amb cancel·lació de soroll</descripcio>
+                <categoria>Accessoris</categoria>
+            </informacio>
+            
+            <detalls>
+                <preu moneda="EUR">199.90</preu>
+                <disponibilitat>Esgotat</disponibilitat>
+                <imatge>https://www.exemple.com/imatges/auriculars_bt.jpg</imatge>
+            </detalls>
+        </product>
+        
+    </productes>
+</botiga>
